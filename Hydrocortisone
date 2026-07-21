@@ -1,0 +1,49 @@
+# Hydrocortisone Layer: Human-in-the-Loop Soothing Protocols
+
+**External, targeted support for when AI systems show signs of "poison" or inflammation.**
+
+Just as hydrocortisone cream calms localized swelling and itch without suppressing the whole immune response, these protocols provide gentle, non-invasive stabilization while the core model heals or is quarantined.
+
+---
+
+## When to Apply (Triggers)
+- Anomaly detected but not yet fully contained.
+- Model shows erratic outputs, over-confidence on suspect topics, or mild drift ("itchy" behavior).
+- During recovery phase after quarantine ("Do Not Scratch" already applied).
+
+---
+
+## Practical Human Actions ("Applying the Cream")
+
+### 1. Localized Assessment  
+Review sandboxed logs/probes for the affected branch or data batch. Name the issue clearly (e.g., "provenance mismatch in embedding cluster X"). Avoid broad system-wide panic.
+
+### 2. External Soothing Wrappers  
+- Deploy lightweight output filters or confidence gates that dampen toxic/erratic responses without altering core weights.  
+- Add temporary context prompts or system instructions that promote calm, grounded replies (e.g., "Prioritize verified sources and acknowledge uncertainty").
+
+### 3. Clean Signal Infusion  
+- Feed small, high-provenance human-curated examples into the conversation or fine-tuning buffer.  
+- Use retrieval-augmented generation (RAG) from trusted internal knowledge bases to counter poisoned latent associations.
+
+### 4. Boundary Support & Monitoring  
+- Implement human oversight loops: route suspect outputs for quick review before they reach users.  
+- Track "healing metrics"—e.g., reduction in anomaly scores, restoration of coherence on clean test sets.  
+- Set gentle rate limits or circuit breakers on affected pathways to prevent over-reaction.
+
+### 5. Let It Land  
+- Once stabilized, gradually reduce external scaffolding.  
+- Document the incident for organizational learning (provenance memory).  
+- Celebrate the adaptive response—the system got stronger without systemic damage.
+
+---
+
+## Tips from Change Management & MLOps
+
+* **Frontline Ownership:** Empower engineers and operators closest to the model to apply initial soothing rather than waiting for heavy-handed central governance.  
+* **Avoid Over-Soothing:** Too much external intervention can create dependency and prompt debt (like chronic cream use thinning the skin). Balance topical patches with underlying structural repair.  
+* **Lightweight Scaffolding:** Keep protocols lightweight, modular, and easy to detach once the clean baseline is restored.
+
+---
+
+*Part of the [Nervous System Thinking for AI Resilience](../README.md) framework.*
